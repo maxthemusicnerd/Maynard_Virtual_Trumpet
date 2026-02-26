@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\processor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\controller.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\entry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\VST\VST_SDK\vst3sdk\public.sdk\source\main\dllmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\version.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\cids.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\processor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\source\controller.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\resource\editor.uidesc">
+      <Filter>Contents\Resources</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\resource\BFA0AC1729BB596A816BB1798732F135_snapshot.png">
+      <Filter>Contents\Resources\Snapshots</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\resource\BFA0AC1729BB596A816BB1798732F135_snapshot_2.0x.png">
+      <Filter>Contents\Resources\Snapshots</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\Maxim Oleshko\Desktop\Sem 4 School\ActualVSTs\TrumpetVST\Maynard Virtual Trumpet\resource\win32resource.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Contents">
+      <UniqueIdentifier>{4422C302-0619-3022-8AC0-B6E789E83A5C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contents\Resources">
+      <UniqueIdentifier>{90F7146F-F4AF-3583-BD32-A39B3EEB0DD9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Contents\Resources\Snapshots">
+      <UniqueIdentifier>{EF80505C-6241-3F6F-BB0C-97014ACB3B62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{F0465062-1C2A-3B8C-AD73-B1713669BCDD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7DC6CBF2-D9B5-3EC6-9678-BFD6507F5E7F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
